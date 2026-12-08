@@ -113,6 +113,29 @@ body .select2-container--open {
   &.is-focused .choices__inner {
     border-color: clr(accent);
   }
+
+  // Match the select2 / native select sizing (37px tall, 0.5em padding).
+  &[data-type*='select-one'] {
+    margin-bottom: 0;
+
+    .choices__inner {
+      display: flex;
+      align-items: center;
+      min-height: 37px;
+      height: 37px;
+      padding: 0 0.5em;
+      font-size: 16px;
+      line-height: 1.2;
+    }
+
+    .choices__list--single {
+      padding: 0 2em 0 3px; // right padding keeps text clear of the arrow
+    }
+
+    .choices__inner .choices__placeholder {
+      opacity: 1;
+    }
+  }
 }
 
 .form-item__dropdown:hover .choices__inner {
