@@ -86,11 +86,37 @@ body .select2-container--open {
   z-index: 0;
 }
 
+.form-item__dropdown:has(.choices) {
+  border: none;
+
+  &::after {
+    z-index: 0;
+  }
+}
+
 .choices {
   .choices__inner {
     background-color: #fff;
     padding: .7rem;
+    border: 1px solid clr(text);
+    border-radius: 5px;
   }
+
+  &.is-open .choices__inner {
+    border-radius: 5px 5px 0 0;
+  }
+
+  &.is-flipped.is-open .choices__inner {
+    border-radius: 0 0 5px 5px;
+  }
+
+  &.is-focused .choices__inner {
+    border-color: clr(accent);
+  }
+}
+
+.form-item__dropdown:hover .choices__inner {
+  border-color: clr(accent);
 }
 
 @supports (-webkit-appearance: none) or (appearance: none) or
