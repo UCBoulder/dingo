@@ -14,13 +14,6 @@ fieldset.required legend,
   @include clearfix;
 }
 
-[id="listjs_search"] {
-  position: relative;
-  input {
-    margin-right: 10px;
-  }
-}
-
 .form-item__label {
   display: block;
   font-weight: 600;
