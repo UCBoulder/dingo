@@ -1,5 +1,8 @@
-.mm-page {
-  margin-top: var(--drupal-displace-offset-top);
+@media (min-width: 64rem) {
+  .mm-page {
+    margin-top: var(--drupal-displace-offset-top);
+    margin-left: var(--drupal-displace-offset-left, 0px)
+  }
 }
 
 header {
